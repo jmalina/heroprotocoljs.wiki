@@ -12,6 +12,12 @@ A port of the mpyq to js called mpyqjs
 
 npm install -S mpyqjs
 
+Running the standalone tool will look something like this:
+
+node heroprotocol.js Towers\ of\ Doom.StormReplay  -d --json > output.txt
+
+^^ I output that big ol'blob to a text file!
+
 
 I believe the most current patch(es) may be missing from the port.
 It didn't work with a game from li-ming balance patch Feb 17th. 
