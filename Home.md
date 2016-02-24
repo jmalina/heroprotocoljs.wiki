@@ -11,3 +11,8 @@ npm yargs
 A port of the mpyq to js called mpyqjs
 
 npm install -S mpyqjs
+
+
+I believe the most current patch(es) may be missing from the port.
+It didn't work with a game from li-ming balance patch Feb 17th. 
+It did work with a game from the end of December 2015. ;)
